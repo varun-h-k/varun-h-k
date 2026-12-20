@@ -18,4 +18,4 @@ I'm a first-year *VLSI Engineering* student exploring programming, electronics, 
 ### 📫 Connect with Me
 - *Email:* neuronainova@gmail.com
 - *LinkedIn:* https://www.linkedin.com/in/varun-harishchandra-a460a841a/
--
+- *Instagram:*https://www.instagram.com/mr_varun_h_k?stkn=MW14OXFpYmRrbWZlYg%3D%3D
