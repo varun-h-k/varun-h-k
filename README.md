@@ -1,16 +1,21 @@
-## Hi there 👋
+### Hi there, I'm Varun 👋
 
-<!--
-**varun-h-k/varun-h-k** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a first-year *VLSI Engineering* student exploring programming, electronics, embedded systems, and automation. I enjoy building hardware-software prototypes and practicing Data Structures & Algorithms consistently.
 
-Here are some ideas to get you started:
+- 🔭 *Currently working on:* Embedded hardware prototypes & solving DSA problems in C++
+- 🌱 *Currently learning:* C, C++, Digital Electronics, and Web Development
+- 💡 *Interests:* VLSI Design, Embedded Systems, IoT, and AI Automation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech & Tools
+- *Languages:* C, C++, HTML, CSS, JavaScript
+- *Hardware & Domains:* Embedded Systems, Microcontrollers, Prototyping
+- *Tools:* Git, GitHub, VS Code
+
+---
+
+### 📫 Connect with Me
+- *Email:* neuronaiinov@gmail.com
+- *LinkedIn:* https://www.linkedin.com/in/varun-harishchandra-a460a841a/
+-
