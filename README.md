@@ -22,7 +22,6 @@ I'm a first-year *VLSI Engineering* student exploring programming, electronics, 
 - *Google Crowdsource Contributor:* Contributed to AI/ML dataset quality and earned official Crowdsource community swag & pin.
 <p align="left">
   <img src="leetcode-50.png" alt="LeetCode 50 Days Badge 2026" width="180" />
-  <img src="Badge.jpeg" alt="Google Crowdsource Swag" width="240" />
 </p>
 
 ### 📫 Connect with Me
