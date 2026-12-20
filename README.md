@@ -18,7 +18,7 @@ I'm a first-year *VLSI Engineering* student exploring programming, electronics, 
 <img src="Badge.jpeg" alt="Google Crowdsource Swag" width="320" />
 
 ## 🏆 LeetCode 50 Days Badge 2026
-![LeetCode 50 Days Badge](images/leetcode-50-days-badge-2026.webp)
+<img src="images/leetcode-50-days-badge-2026.webp" alt="LeetCode 50 Days Badge 2026" width="320" />
 
 ### 📫 Connect with Me
 - *Email:* neuronainova@gmail.com
